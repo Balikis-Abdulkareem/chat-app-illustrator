@@ -1,0 +1,289 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 62.5%;
+}
+body{
+     margin: 0;
+  padding: 0;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    position: relative;
+    font-family: 'Rubik', sans-serif;
+    overflow-x: hidden;
+   min-height: 100vh;
+   /* background: hsl(270, 20%, 96%); */
+}
+body::before{
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 85%;
+
+    top: 0;
+    left: -130px;
+  background: linear-gradient(180deg, hsl(293, 100%, 63%) 0%, hsl(264, 100%, 61%) 100%); 
+ border-bottom-left-radius:50%;
+ border-bottom-right-radius: 50%;
+ z-index: -1;
+}
+body::after{
+       content: "";
+    position: absolute;
+    width: 500px;
+    height: 85%;
+   
+    bottom: 0;
+    right: -200px; 
+    background: hsl(270, 20%, 96%) ;
+     border-top-left-radius:50%;
+ border-top-right-radius: 50%;
+ z-index: -1;
+}
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    width: 100%;
+   
+}
+.chatApp-container{
+    background: hsl(0, 100%, 100%);
+    width: 100%; 
+    max-width: 350px;
+    padding: 10px;
+    border-radius: 25px;
+ box-shadow: 8px 8px 10px 0px hsl(206, 6%, 79%) ;
+
+}
+.chat-content{
+    background:hsl(270, 20%, 96%) ;
+    border-radius: 20px;
+    border: 1px solid hsl(206, 6%, 79%);
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    align-items: center;
+    background: linear-gradient(60deg,hsl(264, 100%, 61%) 0%, hsl(293, 100%, 63%) 100%);
+    color: hsl(276, 100%, 81%);
+    border-radius: 20px;
+    height: 100px;
+padding: 15px; 
+position: relative;
+overflow: hidden;
+font-size: 1.3rem;
+}
+nav::before{
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 50px;
+    background:hsl(0, 100%, 100%);
+top: -30px;
+left: 80px;
+border-bottom-left-radius: 15px;
+border-bottom-right-radius: 15px;
+}
+.chatinfo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-left: -100px;
+}
+.chatinfo h1{
+    color: white;
+    outline: hsl(276, 100%, 81%);
+    font-size: 1.5rem;
+}
+.chatpics{
+    width: 10%;
+    border-radius: 50%;
+    border: 1px solid hsl(270, 20%, 96%);
+}
+.chatbox1{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: flex-start; */
+    gap: 10px;
+    padding: 10px;
+    color: hsl(293, 100%, 63%);
+    font-size: 1.2rem;
+    text-wrap: wrap;
+    font-weight: 400;
+}
+.chatbox1 div, .checkedpara{
+    width: 100%;
+    max-width: 200px;
+    padding: 10px;
+     background: hsl(210, 17%, 91%);
+     border-radius: 10px;
+      color: hsl(293, 100%, 63%);
+}
+.chatbox2{
+    display: flex;
+     justify-content: center;
+     align-items: flex-end;
+    flex-direction: column;
+    gap: 10px;
+    color: hsl(270, 7%, 64%);
+    font-size: 1.2rem;
+        padding: 10px;
+}
+.senderImages{
+    display: flex;
+    justify-content: flex-end;
+     align-items: flex-end;
+    gap: 12px;
+}
+.senderImages img{
+    width: 100%;
+    max-width: 15%;
+    border-radius: 10px;
+}
+.senderpara{
+    background:hsl(0, 100%, 100%) ;
+     width: 100%;
+    max-width: 170px;
+    border-radius:12px 12px 8px 12px ;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    box-shadow: 5px 8px 5px hsl(210, 17%, 91%);
+}
+.chatbox3{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+     font-size: 1.2rem;
+}
+.chatboxrate{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(60deg,hsl(264, 100%, 61%) 0%, hsl(293, 100%, 63%) 100%);
+    max-width: 200px;
+    height: 45px;
+    border-radius:12px 12px 12px 6px ;
+    padding: 10px;
+    color: hsl(0, 100%, 100%);
+}
+.checked{
+    display: flex;
+    gap: 10px;
+}
+.checked i{
+    color: hsl(276, 100%, 81%);
+    font-size: 1.5rem;
+}
+.lastchat{
+     display: flex;
+    justify-content: space-around;
+    align-items: center; 
+   padding: 10px;
+}
+.lastchatpadd{
+    padding: 15px;
+        display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: hsl(0, 100%, 100%);
+    /* padding: 10px; */
+    width: 100%;
+    max-width: 100%;
+    border-radius: 23px;
+    color: hsl(206, 6%, 79%);
+}
+.lastchat span{
+    background-color: hsl(271, 36%, 24%);
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    position: relative;
+    margin-left: -40px;
+  
+}
+.lastchat span i{
+    color: hsl(0, 100%, 100%);
+    position: absolute;
+left: 4px;
+top: 5px;
+}
+.chatBooking h1{
+font-size: 5rem;
+font-weight: 600;
+color: hsl(271, 36%, 24%);
+}
+.chatBooking p{
+    font-size: 1.5rem;
+    overflow: hidden;
+    text-align:start;
+max-width: 450px;
+color: hsl(270, 7%, 64%);
+line-height: 2rem;
+}
+
+@media(max-width:400px){
+    body::before{
+          content: "";
+    position: absolute;
+    width: 100%;
+    max-width: 400px;
+    height: 60%;
+    top: 0;
+    left: -200px;
+    }
+    body::after{
+         content: "";
+    position: absolute;
+    width: 1005;
+    max-width: 430px;
+    height: 40%;
+    bottom:0;
+    right: -200px; 
+    }
+   main{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 85%;
+    height: 60%;
+    font-size: 1rem;
+} 
+
+.chatBooking h1{
+    font-size: 3rem;
+    margin-bottom: 16px;
+    font-weight: 500;
+}
+.chatBooking p{
+ line-height: 2.5rem;  
+ text-align: center; 
+}nav::before{
+   left: 60px; 
+   top: -25px;
+}
+.chatboxrate{
+    max-width: 180px;
+    padding: 5px;
+    font-size: 1.2rem;
+}
+.chatbox1 div, .checkedpara{
+    max-width: 175px;
+}
+.chatboxrate h2{
+    font-size: 1.2rem;
+    margin-right: 1rem;
+}
+}
